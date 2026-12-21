@@ -14,7 +14,7 @@ export const publications = [
     "title": "Quaternion-Valued Wavelets on the Plane: A Construction via the Douglas-Rachford Approach",
     "venue": "To appear in Applied and Computational Harmonic Analysis.",
     "url": "https://arxiv.org/abs/2311.12614",
-    "annotation": "Uses the Douglas–Rachford algorithm to construct nonseparable quaternion-valued wavelets on the plane that are smooth, compactly supported and orthonormal."
+    "annotation": "Constructed novel quaternion-valued wavelets on the plane by formulating wavelet construction as an optimisation problem."
   },
   {
     "year": 2026,
