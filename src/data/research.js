@@ -6,7 +6,7 @@ export const publications = [
     "title": "Multi-Objective Stochastic Optimisation under Distributional Ambiguity: Data-Driven Robust Efficient Solutions via Semi-Definite Programming",
     "venue": "To appear in European Journal of Operational Research.",
     "url": null,
-    "annotation": "Uses semidefinite programming and sample data to identify robust trade-offs between competing objectives when the underlying probability distribution is uncertain."
+    "annotation": "Provides foundational work for the treatment of multi-objective stochastic optimisation under ambiguous probability distributions."
   },
   {
     "year": 2026,
