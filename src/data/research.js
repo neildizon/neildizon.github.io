@@ -10,6 +10,14 @@ export const publications = [
   },
   {
     "year": 2026,
+    "authors": "Dizon, N. D., Hogan, J. A.",
+    "title": "Quaternion-Valued Wavelets on the Plane: A Construction via the Douglas-Rachford Approach",
+    "venue": "To appear in Applied and Computational Harmonic Analysis.",
+    "url": "https://arxiv.org/abs/2311.12614",
+    "annotation": "Uses the Douglas–Rachford algorithm to construct nonseparable quaternion-valued wavelets on the plane that are smooth, compactly supported and orthonormal."
+  },
+  {
+    "year": 2026,
     "authors": "Dizon, N. D., Huang, Q. Y., Jeyakumar, V.",
     "title": "Minimizing Worst-Case Polynomial Expectation over Wasserstein Balls: Convergent SDP Hierarchy, Exact SDP Relaxation and Optimal Distribution Extraction",
     "venue": "Optimization Methods and Software.",
@@ -55,14 +63,6 @@ export const publications = [
     "venue": "Set-Valued Variational Analysis, 34(1), 7.",
     "url": "https://doi.org/10.1007/s11228-026-00793-7",
     "annotation": "Presents a duality-based theory and method for infinite-dimensional uncertainty-constrained approximation problems."
-  },
-  {
-    "year": 2025,
-    "authors": "Dizon, N. D., Hogan, J. A.",
-    "title": "Quaternion-Valued Wavelets on the Plane: A Construction via the Douglas-Rachford Approach",
-    "venue": "To appear in Applied and Computational Harmonic Analysis.",
-    "url": "https://arxiv.org/abs/2311.12614",
-    "annotation": "Uses the Douglas–Rachford algorithm to construct nonseparable quaternion-valued wavelets on the plane that are smooth, compactly supported and orthonormal."
   },
   {
     "year": 2025,
