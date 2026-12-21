@@ -2,6 +2,14 @@
 export const publications = [
   {
     "year": 2026,
+    "authors": "Dizon, N. D., Huang, Q. Y., Jeyakumar, V., Li, G., Tammer, C.",
+    "title": "Multi-Objective Stochastic Optimisation under Distributional Ambiguity: Data-Driven Robust Efficient Solutions via Semi-Definite Programming",
+    "venue": "To appear in European Journal of Operational Research.",
+    "url": null,
+    "annotation": "Uses semidefinite programming and sample data to identify robust trade-offs between competing objectives when the underlying probability distribution is uncertain."
+  },
+  {
+    "year": 2026,
     "authors": "Dizon, N. D., Huang, Q. Y., Jeyakumar, V.",
     "title": "Minimizing Worst-Case Polynomial Expectation over Wasserstein Balls: Convergent SDP Hierarchy, Exact SDP Relaxation and Optimal Distribution Extraction",
     "venue": "Optimization Methods and Software.",
@@ -47,6 +55,14 @@ export const publications = [
     "venue": "Set-Valued Variational Analysis, 34(1), 7.",
     "url": "https://doi.org/10.1007/s11228-026-00793-7",
     "annotation": "Presents a duality-based theory and method for infinite-dimensional uncertainty-constrained approximation problems."
+  },
+  {
+    "year": 2025,
+    "authors": "Dizon, N. D., Hogan, J. A.",
+    "title": "Quaternion-Valued Wavelets on the Plane: A Construction via the Douglas-Rachford Approach",
+    "venue": "To appear in Applied and Computational Harmonic Analysis.",
+    "url": "https://arxiv.org/abs/2311.12614",
+    "annotation": "Uses the Douglas–Rachford algorithm to construct nonseparable quaternion-valued wavelets on the plane that are smooth, compactly supported and orthonormal."
   },
   {
     "year": 2025,
@@ -162,13 +178,6 @@ export const preprints = [
   },
   {
     "year": 2026,
-    "authors": "Dizon, N. D., Huang, Q. Y., Jeyakumar, V., Li, G., Tammer, C.",
-    "title": "Multi-Objective Stochastic Optimisation under Distributional Ambiguity: Data-Driven Robust Efficient Solutions via Semi-Definite Programming",
-    "venue": "Under review, European Journal of Operational Research.",
-    "url": null
-  },
-  {
-    "year": 2026,
     "authors": "Dizon, N. D., Huang, Q. Y., Jeyakumar, V., Li, G.",
     "title": "Beyond Optimal Values: SDP-Based Optimal Distribution Recovery in Piecewise Polynomial Expectation over Wasserstein Balls",
     "venue": "Under review, Journal of Global Optimization.",
@@ -180,13 +189,6 @@ export const preprints = [
     "title": "Interwoven SDP in Primal-Dual Proximal Splitting Methods for Adjustable Robust Convex Optimisation with SOS-Convex Polynomial Constraints",
     "venue": "Under review, Journal of Optimization Theory and Applications.",
     "url": "https://doi.org/10.48550/arXiv.2602.14624"
-  },
-  {
-    "year": 2025,
-    "authors": "Dizon, N. D., Hogan, J. A.",
-    "title": "Quaternion-Valued Wavelets on the Plane: A Construction via the Douglas-Rachford Approach",
-    "venue": "Under review, Applied Computational and Harmonic Analysis.",
-    "url": "https://arxiv.org/abs/2311.12614"
   },
   {
     "year": 2025,
